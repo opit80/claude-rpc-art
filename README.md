@@ -1,0 +1,7 @@
+# claude-rpc-art
+
+Animated Clawd scenes for a personal Claude Code Discord Rich Presence card.
+
+`<theme>/<scene>.gif`, where theme is `day`, `morning`, `night` or `snow`.
+
+Unofficial fan art. Claude, the Claude logo and Clawd belong to Anthropic; this project is not affiliated with Anthropic.
